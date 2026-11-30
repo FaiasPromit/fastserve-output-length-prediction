@@ -1,0 +1,36 @@
+{
+  "iteration_time_model": "results/gpu_iteration_times/iteration_time_model.json",
+  "coefficients": {
+    "D0": 23.502934075318485,
+    "D1": 0.060164866398606034,
+    "D2": 0.003177210897412514,
+    "A": -0.5729275466050228,
+    "Bp": 0.09947584262421029,
+    "Cp": 5.408916539599566e-05
+  },
+  "datasets": {
+    "sharegpt": {
+      "test_requests": 15536,
+      "mean_prompt_len": 105.93473223480947,
+      "mean_output_len": 316.11573120494336,
+      "capacity_req_per_s": 0.817744897812626,
+      "num_queues": 12,
+      "mean_standalone_ms": 7815.635876779165
+    },
+    "alpaca": {
+      "test_requests": 14842,
+      "mean_prompt_len": 17.897587926155506,
+      "mean_output_len": 60.82630373265059,
+      "capacity_req_per_s": 5.195517403753453,
+      "num_queues": 11,
+      "mean_standalone_ms": 1445.2896717166345
+    }
+  },
+  "n_requests": 6000,
+  "seeds": 10,
+  "max_batch_size": 8,
+  "kappa": 8.0,
+  "cap": 2,
+  "heavy_load": 0.98,
+  "overload": 1.05
+}

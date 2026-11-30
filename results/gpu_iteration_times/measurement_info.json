@@ -1,0 +1,12 @@
+{
+  "model": "facebook/opt-13b",
+  "device": "cuda",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "dtype": "torch.float16",
+  "attention": "eager",
+  "torch": "2.4.1+cu121",
+  "transformers": "4.44.2",
+  "warmup": 3,
+  "repeats": 10,
+  "date": "2026-11-29T14:21:42"
+}

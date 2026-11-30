@@ -1,0 +1,13 @@
+# environment and caches
+env/
+hf_cache/
+cache/
+__pycache__/
+*.pyc
+
+# downloaded and generated data
+data/
+
+# job logs (the folder itself is kept for SLURM)
+logs/*
+!logs/.gitkeep
